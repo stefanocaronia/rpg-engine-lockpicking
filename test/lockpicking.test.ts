@@ -255,7 +255,9 @@ describe("lockpicking in a campaign", () => {
             `Bruna passes 2 of the 4 dice of ${door} with their action, 2 left: call lockpicking-pick again at their next action; with Fast Hands, twice in a round. If they leave the lock, fall or turn to fight, break it off with stop.`,
         );
         const [card] = await widgets();
-        expect(card).toMatchObject({ id: "lockpicking.lock", place: "side", title: "Lock", module: `/pkg/%40rpgengine%2Flockpicking/${version}/page.js`, figures: { tumblers: { width: 360, height: 105, mirror: true } } });
+        // After the version, the engine may write a print of the page's files, which is its own to change.
+        expect(card.module?.replace(/~[\w-]+\//, "/")).toBe(`/pkg/%40rpgengine%2Flockpicking/${version}/page.js`);
+        expect(card).toMatchObject({ id: "lockpicking.lock", place: "side", title: "Lock", figures: { tumblers: { width: 360, height: 105, mirror: true } } });
         expect(card.shows?.data).toEqual({ pins: 4, up: 2, held: 0, ones: [], coming: 2, pick: 2 });
         expect(card.shows?.parts).toEqual([
             { who: "Bruna", does: "picks" },
