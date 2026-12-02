@@ -3,7 +3,7 @@
 title: lockpicking by complexity
 about: a lock is opened with d6 by its complexity, a 1 resets it, failures in a row ruin it, proficiency gives rerolls
 language: en
-attribution: Lockpicking by complexity, adapted from Bob World Builder's lockpicking minigame.
+attribution: Lockpicking by complexity, adapted by Stefano Caronia from Bob World Builder's lockpicking minigame, CC BY 4.0.
 needs: {system: 5e}
 # On a lock's page: its DC, written by the master before the first try, and what the attempts did to it. On the character: the rerolls.
 fields:

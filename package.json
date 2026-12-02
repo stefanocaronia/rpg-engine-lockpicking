@@ -1,6 +1,6 @@
 {
   "name": "@rpgengine/lockpicking",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Lockpicking by complexity for RPG Engine, compatible with fifth edition: a lock is opened with d6 by its complexity, a 1 resets it, failures in a row ruin it, proficiency gives rerolls.",
   "type": "module",
   "main": "dist/index.js",
@@ -26,7 +26,7 @@
     "solo-rpg"
   ],
   "author": "Stefano Caronia",
-  "license": "MIT",
+  "license": "(MIT AND CC-BY-4.0)",
   "homepage": "https://github.com/stefanocaronia/rpg-engine-lockpicking#readme",
   "repository": {
     "type": "git",
