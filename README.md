@@ -2,6 +2,8 @@
 
 An extension for [RPG Engine](https://github.com/stefanocaronia/rpg-engine), compatible with fifth edition: in place of the d20 check with thieves' tools, a lock is opened with d6 by its complexity, from its DC rounded to 5. A 1 resets the lock; failures in a row leave signs of tampering, make it harder, then jam it. A rogue takes dice away with their Dexterity; proficiency with thieves' tools gives rerolls, as many as the proficiency bonus, back with a short rest, one an attempt at most, two with expertise. Who is not proficient may still try with a tool of their inventory, such as a knife: four dice a step, no rerolls, and the lock jams at the first failure, at DC 5 the second. In a fight two dice a round, outside one all at once. The engine rolls, asks the player for their rolls and keeps the attempt; the master tells the pins giving way. On the dashboard, the attempt of the party is a card beside the rolls, never the lock's name nor its DC.
 
+The rules, to play them on paper too: [in English](rules/en.md), [in Italian](rules/it.md).
+
 This package works only inside [RPG Engine](https://github.com/stefanocaronia/rpg-engine): it is an extension the engine installs into a campaign, not a library of its own.
 
 ## Install
