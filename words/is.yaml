@@ -1,5 +1,5 @@
 # The words of lockpicking in Icelandic, as the dashboard shows them (D-502, D-505): its title and line in Packages, its fields' names, and what its widget writes; from words/it.yaml.
-title: lásadýrkun eftir flækjustigi, eftir Stefano Caronia
+title: lásadýrkun eftir flækjustigi
 about: lás opnast með d6 eftir flækjustigi sínu, 1 endurstillir hann, mistök í röð eyðileggja hann, leikni gefur endurköst
 # The names of the fields it adds to the system, as the sheet and show write them.
 fields:

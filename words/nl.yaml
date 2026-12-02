@@ -1,5 +1,5 @@
 # The words of lockpicking in Dutch, as the dashboard shows them (D-502, D-505): its title and line in Packages, its fields' names, and what its widget writes; from words/it.yaml.
-title: sloten openen naar complexiteit, door Stefano Caronia
+title: sloten openen naar complexiteit
 about: een slot gaat open met d6 naar zijn complexiteit, een 1 zet het terug, mislukkingen op rij beschadigen het, vaardigheid geeft herworpen
 # The names of the fields it adds to the system, as the sheet and show write them.
 fields:

@@ -1,5 +1,5 @@
 # The words of lockpicking in Greek, as the dashboard shows them (D-502, D-505): its title and line in Packages, its fields' names, and what its widget writes; from words/it.yaml.
-title: το ξεκλείδωμα κατά πολυπλοκότητα, του Stefano Caronia
+title: το ξεκλείδωμα κατά πολυπλοκότητα
 about: μια κλειδαριά ανοίγει με d6 ανάλογα με την πολυπλοκότητά της, ένα 1 την επαναφέρει, οι συνεχόμενες αποτυχίες τη χαλάνε, η επάρκεια δίνει επαναρρίψεις
 # The names of the fields it adds to the system, as the sheet and show write them.
 fields:

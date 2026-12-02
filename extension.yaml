@@ -1,9 +1,9 @@
 # Lockpicking by complexity, for the fifth edition: d6 in place of the d20 to open a lock. Its code rolls and keeps the attempt; its part tells the master how
 # to use it.
-title: lockpicking by complexity, by Stefano Caronia
+title: lockpicking by complexity
 about: a lock is opened with d6 by its complexity, a 1 resets it, failures in a row ruin it, proficiency gives rerolls
 language: en
-attribution: Lockpicking by complexity, by Stefano Caronia, CC BY 4.0.
+attribution: Lockpicking by complexity, adapted from Bob World Builder's lockpicking minigame.
 needs: {system: 5e}
 # On a lock's page: its DC, written by the master before the first try, and what the attempts did to it. On the character: the rerolls.
 fields:

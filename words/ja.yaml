@@ -1,5 +1,5 @@
 # The words of lockpicking in Japanese, as the dashboard shows them (D-502, D-505): its title and line in Packages, its fields' names, and what its widget writes; from words/it.yaml.
-title: 複雑さによる解錠（Stefano Caronia作）
+title: 複雑さによる解錠
 about: 錠前は複雑さに応じてd6で開きます。1が出るとやり直しになり、続けて失敗すると傷み、習熟があれば振り直しができます
 # The names of the fields it adds to the system, as the sheet and show write them.
 fields:

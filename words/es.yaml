@@ -1,5 +1,5 @@
 # The words of lockpicking in Spanish, as the dashboard shows them (D-502, D-505): its title and line in Packages, its fields' names, and what its widget writes; from words/it.yaml.
-title: abrir cerraduras por complejidad, de Stefano Caronia
+title: abrir cerraduras por complejidad
 about: una cerradura se abre con d6 según su complejidad, un 1 la reinicia, los fallos seguidos la estropean, la competencia da repeticiones de tirada
 # The names of the fields it adds to the system, as the sheet and show write them.
 fields:

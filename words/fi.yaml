@@ -1,5 +1,5 @@
 # The words of lockpicking in Finnish, as the dashboard shows them (D-502, D-505): its title and line in Packages, its fields' names, and what its widget writes; from words/it.yaml.
-title: tiirikointi monimutkaisuuden mukaan, tekijä Stefano Caronia
+title: tiirikointi monimutkaisuuden mukaan
 about: lukko aukeaa d6-heitoilla monimutkaisuutensa mukaan, ykkönen palauttaa sen alkuun, peräkkäiset epäonnistumiset pilaavat sen, taitavuus antaa uusintaheittoja
 # The names of the fields it adds to the system, as the sheet and show write them.
 fields:

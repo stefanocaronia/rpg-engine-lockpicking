@@ -1,5 +1,5 @@
 # The words of lockpicking in Italian, as the dashboard shows them (D-502, D-505): its title and line in Packages, its fields' names, and what its widget writes.
-title: lo scasso per complessità, di Stefano Caronia
+title: lo scasso per complessità
 about: una serratura si apre con i d6 secondo la sua complessità, un 1 la resetta, i fallimenti di fila la rovinano, la competenza dà ritiri
 # The names of the fields it adds to the system, as the sheet and show write them.
 fields:

@@ -1,5 +1,5 @@
 # The words of lockpicking in Danish, as the dashboard shows them (D-502, D-505): its title and line in Packages, its fields' names, and what its widget writes; from words/it.yaml.
-title: dirkning efter kompleksitet, af Stefano Caronia
+title: dirkning efter kompleksitet
 about: en lås åbnes med d6 efter sin kompleksitet, en etter nulstiller den, fejl i træk ødelægger den, mestring giver nye slag
 # The names of the fields it adds to the system, as the sheet and show write them.
 fields:

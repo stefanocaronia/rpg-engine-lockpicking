@@ -1,5 +1,5 @@
 # The words of lockpicking in Portuguese (Brazil), as the dashboard shows them (D-502, D-505): its title and line in Packages, its fields' names, and what its widget writes; from words/it.yaml.
-title: abrir fechaduras por complexidade, de Stefano Caronia
+title: abrir fechaduras por complexidade
 about: uma fechadura se abre com d6 conforme sua complexidade, um 1 a reinicia, falhas seguidas a estragam, a proficiência dá novas rolagens
 # The names of the fields it adds to the system, as the sheet and show write them.
 fields:

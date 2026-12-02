@@ -1,5 +1,5 @@
 # The words of lockpicking in Polish, as the dashboard shows them (D-502, D-505): its title and line in Packages, its fields' names, and what its widget writes; from words/it.yaml.
-title: otwieranie zamków według złożoności, autor Stefano Caronia
+title: otwieranie zamków według złożoności
 about: zamek otwiera się rzutami k6 według jego złożoności, jedynka go resetuje, porażki z rzędu go psują, biegłość daje przerzuty
 # The names of the fields it adds to the system, as the sheet and show write them.
 fields:

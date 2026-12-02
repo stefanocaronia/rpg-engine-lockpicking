@@ -1,5 +1,5 @@
 # The words of lockpicking in Turkish, as the dashboard shows them (D-502, D-505): its title and line in Packages, its fields' names, and what its widget writes; from words/it.yaml.
-title: karmaşıklığa göre kilit açma, Stefano Caronia'dan
+title: karmaşıklığa göre kilit açma
 about: bir kilit karmaşıklığına göre d6'larla açılır, bir 1 onu sıfırlar, art arda başarısızlıklar onu bozar, yeterlilik yeniden atışlar verir
 # The names of the fields it adds to the system, as the sheet and show write them.
 fields:

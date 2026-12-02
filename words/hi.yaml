@@ -1,5 +1,5 @@
 # The words of lockpicking in Hindi, as the dashboard shows them (D-502, D-505): its title and line in Packages, its fields' names, and what its widget writes; from words/it.yaml.
-title: जटिलता के अनुसार ताला खोलना, Stefano Caronia का
+title: जटिलता के अनुसार ताला खोलना
 about: ताला अपनी जटिलता के अनुसार d6 से खुलता है, 1 आने पर वह फिर से शुरू हो जाता है, लगातार विफलताएँ उसे बिगाड़ देती हैं, दक्षता से दोबारा रोल मिलते हैं
 # The names of the fields it adds to the system, as the sheet and show write them.
 fields:

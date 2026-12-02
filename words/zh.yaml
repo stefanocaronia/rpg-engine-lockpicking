@@ -1,5 +1,5 @@
 # The words of lockpicking in Chinese (Simplified), as the dashboard shows them (D-502, D-505): its title and line in Packages, its fields' names, and what its widget writes; from words/it.yaml.
-title: 按复杂度开锁，作者 Stefano Caronia
+title: 按复杂度开锁
 about: 锁按复杂度掷d6打开，掷出1会让它复原，连续失败会损坏它，熟练给予重掷
 # The names of the fields it adds to the system, as the sheet and show write them.
 fields:

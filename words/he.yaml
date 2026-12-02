@@ -1,5 +1,5 @@
 # The words of lockpicking in Hebrew, as the dashboard shows them (D-502, D-505): its title and line in Packages, its fields' names, and what its widget writes; from words/it.yaml.
-title: פריצת מנעולים לפי מורכבות, מאת Stefano Caronia
+title: פריצת מנעולים לפי מורכבות
 about: מנעול נפתח בקוביות d6 לפי מורכבותו, 1 מאפס אותו, כישלונות רצופים מקלקלים אותו, הכשרה נותנת הטלות חוזרות
 # The names of the fields it adds to the system, as the sheet and show write them.
 fields:

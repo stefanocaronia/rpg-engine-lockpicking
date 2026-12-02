@@ -1,5 +1,5 @@
 # The words of lockpicking in Arabic, as the dashboard shows them (D-502, D-505): its title and line in Packages, its fields' names, and what its widget writes; from words/it.yaml.
-title: فتح الأقفال حسب التعقيد، من تأليف Stefano Caronia
+title: فتح الأقفال حسب التعقيد
 about: يُفتح القفل برميات d6 حسب تعقيده، والـ1 يعيده إلى البداية، والإخفاقات المتتالية تفسده، والإتقان يمنح إعادات للرمي
 # The names of the fields it adds to the system, as the sheet and show write them.
 fields:

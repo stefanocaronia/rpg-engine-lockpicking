@@ -1,5 +1,5 @@
 # The words of lockpicking in Hungarian, as the dashboard shows them (D-502, D-505): its title and line in Packages, its fields' names, and what its widget writes; from words/it.yaml.
-title: zárnyitás bonyolultság szerint, Stefano Caronia munkája
+title: zárnyitás bonyolultság szerint
 about: a zár k6-okkal nyílik a bonyolultsága szerint, egy 1-es visszaállítja, az egymás utáni kudarcok elrontják, a jártasság újradobásokat ad
 # The names of the fields it adds to the system, as the sheet and show write them.
 fields:

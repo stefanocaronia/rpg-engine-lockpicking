@@ -1,5 +1,5 @@
 # The words of lockpicking in German, as the dashboard shows them (D-502, D-505): its title and line in Packages, its fields' names, and what its widget writes; from words/it.yaml.
-title: das Schlossknacken nach Komplexität, von Stefano Caronia
+title: das Schlossknacken nach Komplexität
 about: ein Schloss öffnet sich mit W6 nach seiner Komplexität, eine 1 setzt es zurück, Fehlschläge in Folge ruinieren es, Übung gibt Neuwürfe
 # The names of the fields it adds to the system, as the sheet and show write them.
 fields:

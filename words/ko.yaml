@@ -1,5 +1,5 @@
 # The words of lockpicking in Korean, as the dashboard shows them (D-502, D-505): its title and line in Packages, its fields' names, and what its widget writes; from words/it.yaml.
-title: 복잡도에 따른 자물쇠 따기, Stefano Caronia 제작
+title: 복잡도에 따른 자물쇠 따기
 about: 자물쇠는 복잡도에 따라 d6로 열려요. 1이 나오면 처음으로 돌아가고, 연달아 실패하면 망가지며, 숙련이 있으면 다시 굴릴 수 있어요
 # The names of the fields it adds to the system, as the sheet and show write them.
 fields:
