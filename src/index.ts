@@ -94,7 +94,8 @@ function lockText(game: GameView, lock: Lock, picker: Picker): string
             : `${picker.name} rolls ${dice}d6, in ${rounds} round${rounds === 1 ? "" : "s"} (${seconds} s), with ${rerollsText(rerollsOf(picker))}${emptyText(picker)}${most}.`,
     ];
 
-    if (held !== undefined) {
+    // An attempt left half way on a lock opened meanwhile, as with its key, is over.
+    if (held !== undefined && lock.state !== "open" && lock.state !== "jammed") {
         const waiting = held.pending === undefined ? "" : `, ${onesText(held.pending.ones)} waiting for ${held.pending.physical === true ? "the rerolls' values, or reroll false" : "reroll true or false"}`;
         lines.push(`${held.who} is picking it: ${held.passed} of ${held.dice} dice passed${waiting}.`);
     }

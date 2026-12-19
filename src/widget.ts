@@ -14,8 +14,8 @@ export function lockWidget(game: GameView, card?: string): Widget | undefined
     const state = stateOf(game);
     const members = game.party()?.members ?? [];
     const ofParty = (who: string): boolean => members.some((member) => member.name === who);
-    // As a question's card, the attempt of its key; in the column, the party's first.
-    const going = Object.entries(state.attempts ?? {}).find(([, held]) => (card === undefined ? ofParty(held.who) : held.card === card));
+    // As a question's card, the attempt of its key; in the column, the party's first; none on a lock opened meanwhile, as with its key: its card goes.
+    const going = Object.entries(state.attempts ?? {}).find(([lock, held]) => stillToPick(game, lock) && (card === undefined ? ofParty(held.who) : held.card === card));
     const ended = card === undefined ? state.last !== undefined && ofParty(state.last.who) && state.last.scene === sceneOf(game).scene : state.last?.card === card;
     const last = ended ? state.last : undefined;
     const shown = going === undefined ? last : { lock: going[0], ...going[1], outcome: undefined };
@@ -54,6 +54,13 @@ export function lockWidget(game: GameView, card?: string): Widget | undefined
                 : [{ track: { label: "Rerolls", value: Math.min(rerolls.value, rerollsMax), max: rerollsMax, look: "pips" as const, stage: "start" as const, tone: "good" as const } }]),
         ],
     };
+}
+
+/** Whether a lock is still there to pick: neither open nor jammed, as its page says, whatever opened it, a key, a spell or the dice. */
+function stillToPick(game: GameView, lock: string): boolean
+{
+    const state = readLock(game.page(lock)).state;
+    return state !== "open" && state !== "jammed";
 }
 
 /** What an attempt left half way still needs, as its card says it once the call ends: "2 to go". */

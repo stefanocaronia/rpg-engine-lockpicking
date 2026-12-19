@@ -251,7 +251,8 @@ describe("lockpicking in a campaign", () => {
         await ok("scene", "open", "--title", "Ronda", "--type", "combat", "--with", "Bruna");
         await ok("scene", "order", "--order", "Bruna");
         clicks = [0];
-        expect(await pick()).toBe(
+        // The engine may add its own lines about the turn below the extension's.
+        expect((await pick()).split("\n")[0]).toBe(
             `Bruna passes 2 of the 4 dice of ${door} with their action, 2 left: call lockpicking-pick again at their next action; with Fast Hands, twice in a round. If they leave the lock, fall or turn to fight, break it off with stop.`,
         );
         const [card] = await widgets();
@@ -269,7 +270,7 @@ describe("lockpicking in a campaign", () => {
         expect(JSON.stringify(card)).not.toContain(door);
 
         clicks = [0];
-        expect(await pick()).toBe(`Bruna picks ${door}: 4d6 without a 1 left. It is open (lock-state open; clear it when it is locked again).`);
+        expect((await pick()).split("\n")[0]).toBe(`Bruna picks ${door}: 4d6 without a 1 left. It is open (lock-state open; clear it when it is locked again).`);
         expect((await widgets())[0].shows?.parts?.[0]).toEqual({ lead: "Open", icon: expect.stringMatching(/^M7 11V8a5 5 0 0 1 9.6-2/), tone: "good" });
         await ok("config", "language", "it");
         expect((await widgets())[0]).toMatchObject({
@@ -558,6 +559,22 @@ describe("lockpicking in a campaign", () => {
         }, { timeout: 5000 });
         expect(left).toMatchObject({ widget: "lockpicking.lock", key: "attempt-1" });
         expect(left.shows.parts[0]).toMatchObject({ lead: "Open", tone: "good" });
+    });
+
+    it("shows no attempt left half way on a lock opened by other means, as with its key, so that its card goes, from the column too (D-507)", async () => {
+        await campaign(15, 4, 5);
+        await ok("scene", "open", "--title", "Ronda", "--type", "combat", "--with", "Bruna");
+        await ok("scene", "order", "--order", "Bruna");
+        // The card the attempt asks in, which the dashboard reads again at each change of the game, keeping it while it shows the same.
+        let card: Rows["card"];
+        context = { ...context, page: { choose: async (_question, _title, _labels, _signal, rows) => ((card = rows?.card), 0) } };
+        expect(await pick()).toContain("2 left");
+        expect(JSON.stringify(await card?.shows())).toContain('{"text":{"text":"{left} to go","values":{"left":2}}}');
+
+        await ok("write", door, "--set", "lock-state=open", "--why", "opened with the guard's key");
+        expect(await card?.shows()).toBeUndefined();
+        expect((await widgets())[0].shows).toBeUndefined();
+        expect(await ok("lockpicking", door)).not.toContain("is picking it");
     });
 
     it("shows in a question's card the attempt of its key, not another of the party's, and names a new attempt anew after the time passes (D-507)", async () => {
