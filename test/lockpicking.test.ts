@@ -1,6 +1,6 @@
 // The lockpicking extension (D-257, D-505): the rules of complexity, failures and rerolls, and the extension in a campaign of the fifth edition, through the
 // engine's commands, with the dice given and the player's clicks faked.
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -71,8 +71,8 @@ describe("the rules of lockpicking by complexity", () => {
         ]);
     });
 
-    it("keep the failures from 0 to what jams the lock, wear it only at the third of who is proficient and never unjam it, over any run of attempts", () => {
-        fc.assert(fc.property(fc.array(fc.boolean(), { maxLength: 30 }), fc.boolean(), fc.integer({ min: 1, max: 40 }), (outcomes, proficient, dc) => {
+    it("keep the failures from 0 to what jams the lock, wear it only at the third of who is proficient and never unjam it, over any run of attempts", async () => {
+        await fc.assert(fc.property(fc.array(fc.boolean(), { maxLength: 30 }), fc.boolean(), fc.integer({ min: 1, max: 40 }), (outcomes, proficient, dc) => {
             let lock = { failures: 0, worn: 0, jammed: false };
 
             for (const opens of outcomes) {
@@ -91,7 +91,7 @@ describe("the rules of lockpicking by complexity", () => {
         }));
     });
 
-    it("spend in an attempt one reroll at most, two with expertise, none without proficiency, rerolling the ones to the end (D-508)", () => {
+    it("spend in an attempt one reroll at most, two with expertise, none without proficiency, rerolling the ones to the end (D-508)", async () => {
         expect([rerollsPerAttempt(true, false), rerollsPerAttempt(true, true), rerollsPerAttempt(false, true)]).toEqual([1, 2, 0]);
         const rolled = (dice: number, rerolls: number, ...given: number[]) => rolledAttempt(dice, rerolls, faces(...given));
         expect(rolled(4, 1, 1, 2, 3, 4, 5)).toEqual({ opened: true, spent: 1 });
@@ -100,7 +100,7 @@ describe("the rules of lockpicking by complexity", () => {
         expect(rolled(4, 2, 1, 2, 3, 4, 1, 6)).toEqual({ opened: true, spent: 2 });
         expect(rolled(4, 0, 2, 3, 4, 5)).toEqual({ opened: true, spent: 0 });
 
-        fc.assert(fc.property(fc.integer({ min: 0, max: 16 }), fc.integer({ min: 0, max: 2 }), fc.array(fc.integer({ min: 1, max: 6 }), { minLength: 40, maxLength: 40 }), (dice, rerolls, given) => {
+        await fc.assert(fc.property(fc.integer({ min: 0, max: 16 }), fc.integer({ min: 0, max: 2 }), fc.array(fc.integer({ min: 1, max: 6 }), { minLength: 40, maxLength: 40 }), (dice, rerolls, given) => {
             const { opened, spent } = rolledAttempt(dice, rerolls, faces(...given));
             expect(spent).toBeGreaterThanOrEqual(0);
             expect(spent).toBeLessThanOrEqual(rerolls);
@@ -108,12 +108,12 @@ describe("the rules of lockpicking by complexity", () => {
         }));
     });
 
-    it("spend a reroll for each 1 only when they cover them all, never below 0 and never in part; many ones are one failure", () => {
+    it("spend a reroll for each 1 only when they cover them all, never below 0 and never in part; many ones are one failure", async () => {
         expect([canReroll(0, 3), canReroll(1, 1), canReroll(2, 1), canReroll(2, 2)]).toEqual([false, true, false, true]);
         expect([rerollsLeft(2, 3), rerollsLeft(2, 1)]).toEqual([1, 1]);
         expect(onesIn([1, 1, 4, 6])).toBe(2);
 
-        fc.assert(fc.property(fc.integer({ min: 1, max: 12 }), fc.integer({ min: 0, max: 12 }), (ones, rerolls) => {
+        await fc.assert(fc.property(fc.integer({ min: 1, max: 12 }), fc.integer({ min: 0, max: 12 }), (ones, rerolls) => {
             const left = rerollsLeft(ones, rerolls);
             expect(left).toBeGreaterThanOrEqual(0);
             expect(left).toBe(canReroll(ones, rerolls) ? rerolls - ones : rerolls);
@@ -139,8 +139,8 @@ describe("the cylinder the page code draws (D-509, D-510)", () => {
         }
     });
 
-    it("never gives more pins up, held, marked or coming than there are, whatever the attempt", () => {
-        fc.assert(
+    it("never gives more pins up, held, marked or coming than there are, whatever the attempt", async () => {
+        await fc.assert(
             fc.property(
                 fc.integer({ min: 0, max: 24 }),
                 fc.integer({ min: 0, max: 30 }),
