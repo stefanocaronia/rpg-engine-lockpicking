@@ -52,7 +52,7 @@
     "format": "eslint --fix . && dprint fmt"
   },
   "devDependencies": {
-    "@rpgengine/system-5e": "^0.18.2",
+    "@rpgengine/system-5e": "^0.19.2",
     "@stylistic/eslint-plugin": "^6.0.1",
     "@types/node": "^24.19.2",
     "@typescript-eslint/parser": "^8.72.1",
@@ -60,7 +60,7 @@
     "eslint": "^10.14.0",
     "fast-check": "^5.0.1",
     "preact": "^11.2.0",
-    "rpg-engine": "^0.55.1",
+    "rpg-engine": "^0.62.0",
     "typescript": "^6.0.3",
     "vitest": "^5.0.3"
   }
