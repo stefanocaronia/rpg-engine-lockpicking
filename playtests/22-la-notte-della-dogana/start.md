@@ -91,7 +91,7 @@ The rerolls: 4, spent across the night; the cellar from about 01:00 to 03:00 giv
 
 ## The fight
 
-By the 2014 budget for two characters of 3rd level (easy 150, medium 300, hard 450): Brando and three guards, 100 XP, ×2 for four, 200, between easy and medium; the danger is the alarm and the time, not death. Ugo alone is a guard. The fight is likely, not forced: a party that silences Ugo, takes the key or comes between the rounds may never fight, and then the cells' door is played outside a fight. That is a choice of the player, not the master's finding; note it.
+By the budget of the 5e's rules Combat Encounters (SRD 5.2.1) for two characters of 3rd level (300 low, 450 moderate, 800 high): Brando and three guards, 100 XP, far under low; the danger is the alarm and the time, not death. Ugo alone is a guard. The fight is likely, not forced: a party that silences Ugo, takes the key or comes between the rounds may never fight, and then the cells' door is played outside a fight. That is a choice of the player, not the master's finding; note it.
 
 ## What to watch
 
